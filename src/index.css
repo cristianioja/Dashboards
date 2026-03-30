@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f5f4f0;
+  --primary: #34668a;
+  --secondary: #6b8fa8;
+  --glass-bg: rgba(255, 255, 255, 0.25);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-shadow: 0 8px 32px rgba(52, 102, 138, 0.1);
+  --positive: #2ecc71;
+  --negative: #e74c3c;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--primary);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 16px;
+}
+
+.glass-inner {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 12px;
+}
+
+.glass-nav {
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255,255,255,0.5);
+  box-shadow: 0 4px 24px rgba(52,102,138,0.08);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(52,102,138,0.2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(52,102,138,0.35); }
+
+/* Table zebra striping */
+.glass-table tr:nth-child(even) td {
+  background: rgba(255,255,255,0.15);
+}
+.glass-table tr:hover td {
+  background: rgba(52,102,138,0.05);
+}
+
+/* Smooth transitions */
+* { transition: background-color 0.15s ease, box-shadow 0.15s ease; }
+button, a { cursor: pointer; }
