@@ -1,0 +1,64 @@
+/* CM Productions — standalone brand styles */
+
+:root {
+  --cm-ink: #0c1a26;
+  --cm-ink-soft: #1a2b3a;
+  --cm-cream: #f5f1ec;
+  --cm-sand: #e8dfd2;
+  --cm-line: #d9d1c4;
+  --cm-text: #1a2b3a;
+  --cm-text-muted: #5a6b78;
+  --cm-blue: #34668a;
+  --cm-blue-deep: #1f3f57;
+  --cm-blue-soft: #6b8fa8;
+  --cm-coral: #e85a3c;
+  --cm-coral-soft: #f08a73;
+  --cm-shadow: 0 24px 60px rgba(12, 26, 38, 0.18);
+  --cm-display: 'Space Grotesk', system-ui, -apple-system, Segoe UI, sans-serif;
+  --cm-body: 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--cm-cream);
+  color: var(--cm-text);
+  font-family: var(--cm-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100%;
+}
+
+#cmprod-root { min-height: 100vh; }
+
+a { color: inherit; text-decoration: none; }
+
+button { font-family: inherit; }
+
+::selection { background: var(--cm-coral); color: var(--cm-cream); }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(12,26,38,0.18); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(12,26,38,0.32); }
+
+.cm-display {
+  font-family: var(--cm-display);
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+.cm-mono-eyebrow {
+  font-family: var(--cm-display);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
